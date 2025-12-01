@@ -48,17 +48,17 @@ I'm a passionate and detail-oriented web developer who enjoys building dynamic, 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sabba-hossain" target="_blank">
+  <a href="https://www.linkedin.com/in/arifursajid3456" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:sabbahossain@gmail.com" target="_blank">
+  <a href="mailto:arifursajid4567@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.fiverr.com/SabbaJrDev" target="_blank">
-    <img src="https://img.shields.io/badge/-Fiverr-1DBF73?style=flat&logo=fiverr&logoColor=white"/>
-  </a>
-  <a href="https://github.com/sabba1010" target="_blank">
+  <a href="https://github.com/arifurrahmansajid" target="_blank">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white"/>
+  </a>
+   <a href="https://x.com/ArifurSaji18609" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white&style=for-the-badge" alt="Twitter">
   </a>
 </p>
 
